@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "edition": "November 5–11, 2026",
+  "articles": [
+    {
+      "id": "meditation-and-attention",
+      "sourceName": "National Center for Complementary and Integrative Health",
+      "sourceURL": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "sourceDate": null,
+      "topic": "Meditation",
+      "imageAsset": "NourishStillness",
+      "headline": "What counts as meditation?",
+      "summary": "Meditation includes practices such as focusing on the breath or a sound, while mindfulness involves present-moment awareness with less judgment. Research on one technique or structured program should not be generalized to all forms of meditation."
+    },
+    {
+      "id": "ways-to-unwind",
+      "sourceName": "National Center for Complementary and Integrative Health",
+      "sourceURL": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know",
+      "sourceDate": null,
+      "topic": "Stress",
+      "headline": "Two ways to think about unwinding",
+      "summary": "Guided imagery and progressive muscle relaxation aim to elicit a bodily relaxation response, which can include slower breathing and heart rate. Evidence for their effects varies by technique and outcome."
+    },
+    {
+      "id": "a-steady-sleep-rhythm",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "sourceDate": null,
+      "topic": "Sleep",
+      "imageAsset": "NourishRest",
+      "headline": "What a steady sleep rhythm looks like",
+      "summary": "NHLBI recommends allowing enough time for sleep, keeping bed and wake times reasonably consistent, and making the period before bed quieter and less brightly lit. These are general sleep habits, not a guarantee of better sleep."
+    },
+    {
+      "id": "sleep-and-focus",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+      "sourceDate": null,
+      "topic": "Attention",
+      "headline": "What sleep has to do with focus",
+      "summary": "Insufficient sleep can make it harder to learn, focus, make decisions, or respond quickly. Difficulty focusing alone does not tell you whether sleep is the cause."
+    },
+    {
+      "id": "what-happens-during-sleep",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "sourceDate": null,
+      "topic": "Sleep",
+      "headline": "What happens after you fall asleep?",
+      "summary": "Sleep cycles through REM and non-REM phases, with deep non-REM sleep usually more prominent earlier and REM taking up more time later. The balance changes over the night, and brief awakenings between cycles can occur."
+    },
+    {
+      "id": "movement-and-wellbeing",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/physical-activity-basics/benefits/index.html",
+      "sourceDate": "2025-12-04",
+      "topic": "Movement",
+      "headline": "What a single bout of movement can change",
+      "summary": "CDC distinguishes immediate effects of moderate to vigorous movement, such as reduced short-term feelings of anxiety in adults, from longer-term benefits of regular activity. These general findings do not predict how any individual session will feel."
+    },
+    {
+      "id": "making-room-for-movement",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html",
+      "sourceDate": "2025-12-04",
+      "topic": "Movement",
+      "headline": "Movement can add up across the week",
+      "summary": "Adult physical activity guidance allows aerobic activity to be spread throughout the week rather than completed in one block, and CDC describes some activity as better than none. This is population-level guidance, not a personal prescription."
+    },
+    {
+      "id": "what-makes-a-connection",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/social-connectedness/about/index.html",
+      "sourceDate": "2024-05-15",
+      "topic": "Social connection",
+      "imageAsset": "NourishConnection",
+      "headline": "What makes a relationship feel connected?",
+      "summary": "CDC describes social connection through the structure, purpose, and quality of relationships, including belonging and support. A simple count of contacts misses part of the picture, and connection needs vary between people."
+    },
+    {
+      "id": "small-acts-of-connection",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/social-connectedness/improving/index.html",
+      "sourceDate": "2024-05-15",
+      "topic": "Social connection",
+      "headline": "Making room for small moments of connection",
+      "summary": "CDC offers examples such as checking in with someone, sharing an activity already in a routine, or joining a group around a common interest. These examples can be adapted to different circumstances and carry no promise of a particular health outcome."
+    },
+    {
+      "id": "recognizing-everyday-stress",
+      "sourceName": "National Institute of Mental Health",
+      "sourceURL": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "sourceDate": null,
+      "topic": "Stress",
+      "headline": "Everyday stress: what the term describes",
+      "summary": "The National Institute of Mental Health describes stress as a mental or physical response to an external cause. A stressor can be brief or recur over time. That distinction helps describe everyday demands; it is not a diagnosis."
+    }
+  ],
+  "nextPage": null
+}

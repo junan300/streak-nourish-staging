@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "edition": "November 5–11, 2026",
+  "leadStartsOn": "2026-11-05",
+  "articles": [
+    {
+      "id": "noticing-a-wandering-mind",
+      "sourceName": "NeuroImage · Hasenkamp and colleagues",
+      "sourceURL": "https://wendyhasenkamp.net/wp-content/uploads/2016/02/hasenkamp-neuroimage-2012.pdf",
+      "sourceDate": null,
+      "topic": "Meditation",
+      "imageAsset": "NourishStillness",
+      "headline": "Catching the mind mid-wander",
+      "summary": "In a small brain imaging study, 14 experienced meditators pressed a button when they noticed their attention had drifted from their breath. Researchers used those moments to distinguish wandering, noticing, shifting attention and focusing. Those categories describe the study, and everyday meditation can feel quite different."
+    },
+    {
+      "id": "a-blue-sunset-on-mars",
+      "sourceName": "NASA Science · Curiosity mission",
+      "sourceURL": "https://science.nasa.gov/photojournal/sunset-in-mars-gale-crater/",
+      "sourceDate": null,
+      "topic": "Space",
+      "headline": "Why a sunset on Mars can look blue",
+      "summary": "NASA’s Curiosity rover saw a blue glow around the setting Sun in Gale Crater in 2015. Fine Martian dust scatters different colors in different directions, leaving blue light concentrated near the Sun.",
+      "imagePath": "images/mars-sunset-8747e344addd02ef.jpg"
+    },
+    {
+      "id": "leave-a-gap-before-reviewing",
+      "sourceName": "Psychological Science · Cepeda and colleagues",
+      "sourceURL": "https://digitalcommons.usf.edu/psy_facpub/1766/",
+      "sourceDate": null,
+      "topic": "Learning",
+      "headline": "How long should a review wait?",
+      "summary": "More than 1,350 participants learned facts and reviewed them after different gaps. When the test was farther away, a longer gap generally helped people remember. The study used facts, so it offers no universal schedule for learning a skill."
+    },
+    {
+      "id": "three-hearts-one-octopus",
+      "sourceName": "National Oceanic and Atmospheric Administration",
+      "sourceURL": "https://www.noaa.gov/stories/love-is-in-air-and-sea-5-facts-about-affections-of-marine-creatures",
+      "sourceDate": null,
+      "topic": "Ocean life",
+      "headline": "Why an octopus has three hearts",
+      "summary": "Two hearts pump blood to the gills, where it picks up oxygen. The third sends that oxygen-rich blood through the rest of the body."
+    },
+    {
+      "id": "sleeping-on-the-wing",
+      "sourceName": "Nature Communications · Rattenborg and colleagues",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/27485308/",
+      "sourceDate": null,
+      "topic": "Animal sleep",
+      "headline": "Frigatebirds catch sleep in flight",
+      "summary": "Brain recordings showed great frigatebirds sometimes sleeping over the ocean with one or both brain hemispheres asleep. They slept much less in flight than on land, and the findings do not show that all flying birds do this."
+    },
+    {
+      "id": "how-a-raindrop-sends-up-a-spray",
+      "sourceName": "MIT · Joung and Buie research",
+      "sourceURL": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114",
+      "sourceDate": "2015-01-14",
+      "topic": "Weather",
+      "headline": "Raindrops launch a tiny spray",
+      "summary": "High-speed recordings showed drops hitting porous surfaces trapping tiny bubbles that burst and send smaller droplets into the air. Researchers proposed this as one way earthy smells may travel after light rain, but the lab work demonstrated the spray mechanism rather than measuring every source of rain scent.",
+      "imagePath": "images/rain-on-soil-f049e40bcb0dfc10.jpg"
+    },
+    {
+      "id": "a-flower-that-needs-a-buzz",
+      "sourceName": "USDA Forest Service · Bee Basics",
+      "sourceURL": "https://www.fs.usda.gov/wildflowers/pollinators/documents/BeeBasics.pdf",
+      "sourceDate": null,
+      "topic": "Pollinators",
+      "headline": "A tomato flower that opens with a buzz",
+      "summary": "Some bees vibrate flowers to shake pollen out of tiny openings in the anthers. Tomato flowers are a familiar example of this process, called buzz pollination."
+    },
+    {
+      "id": "the-moon-laser-echo",
+      "sourceName": "NASA Jet Propulsion Laboratory",
+      "sourceURL": "https://www.jpl.nasa.gov/news/earth-moon-system/",
+      "sourceDate": "1989-07-17",
+      "topic": "Space",
+      "headline": "Laser echoes track the Moon's retreat",
+      "summary": "Astronomers measure the distance to the Moon by timing laser pulses that bounce off reflectors on its surface. Years of measurements show the Moon’s orbit gradually widening. Its distance also naturally varies within each orbit."
+    },
+    {
+      "id": "why-snow-crystals-come-in-sixes",
+      "sourceName": "National Oceanic and Atmospheric Administration",
+      "sourceURL": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow",
+      "sourceDate": null,
+      "topic": "Weather",
+      "headline": "Snow's sixfold pattern takes many shapes",
+      "summary": "Water molecules arrange themselves in ice in a pattern that gives a single snow crystal sixfold symmetry. Temperature and humidity along its path influence whether it becomes a plate, needle or branched form, so the familiar six-point star is only one appearance."
+    },
+    {
+      "id": "a-hummingbird-in-torpor",
+      "sourceName": "Science · Hainsworth and Wolf",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/5435893/",
+      "sourceDate": "1970-04-17",
+      "topic": "Animal biology",
+      "headline": "A hummingbird turns down its metabolism",
+      "summary": "Researchers measured body temperature and oxygen use in purple-throated caribs during torpor, a temporary state of lowered temperature and metabolism. The birds maintained a lower body temperature across a range of air temperatures, with oxygen use rising when the air grew colder below that range. The experiment covered one species under specific conditions."
+    }
+  ],
+  "nextPage": "editions/6f092eeef574b384d472/2.json"
+}
