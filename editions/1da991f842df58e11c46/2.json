@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "edition": "November 5–11, 2026",
+  "articles": [
+    {
+      "id": "meditation-and-attention",
+      "sourceName": "National Center for Complementary and Integrative Health",
+      "sourceURL": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "sourceDate": null,
+      "topic": "Meditation",
+      "imageAsset": "NourishStillness",
+      "headline": "What counts as meditation?",
+      "summary": "Meditation includes practices such as focusing on the breath or a sound, while mindfulness involves present-moment awareness with less judgment. Research on one technique or structured program should not be generalized to all forms of meditation.",
+      "details": "Meditation covers a variety of practices meant to calm the mind and support well-being. Some focus attention on the breath, a sound, an image or a mantra, a repeated word or phrase. Mindfulness means keeping attention on the present moment without judging it. Structured programs such as mindfulness-based stress reduction add discussion and other strategies to the practice.\n\nThe National Center for Complementary and Integrative Health calls much of the research preliminary. Some reviews found mindfulness approaches helped anxiety and depression about as well as established therapies. Meditation is usually considered low-risk, yet few studies have looked for harm; a 2020 review of 83 studies found about 8 percent of participants had a negative effect, most often anxiety or depression.\n\nResults from one technique or program don't carry over to every form of meditation, and the center advises against using meditation to replace conventional care."
+    },
+    {
+      "id": "ways-to-unwind",
+      "sourceName": "National Center for Complementary and Integrative Health",
+      "sourceURL": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know",
+      "sourceDate": null,
+      "topic": "Stress",
+      "headline": "Two ways to think about unwinding",
+      "summary": "Guided imagery and progressive muscle relaxation aim to elicit a bodily relaxation response, which can include slower breathing and heart rate. Evidence for their effects varies by technique and outcome.",
+      "details": "Relaxation techniques aim to bring on the relaxation response, the opposite of the stress response: slower breathing, lower blood pressure and a slower heart rate. The list includes progressive muscle relaxation, which tenses and then releases muscle groups; guided imagery; autogenic training; biofeedback; self-hypnosis; and breathing exercises such as diaphragmatic breathing.\n\nThe evidence is mixed and often low in quality. Some studies suggest help with certain kinds of pain and with anxiety, and a review of slow-breathing studies linked it to a modest drop in blood pressure. For sleep problems, relaxation on its own doesn't look especially promising.\n\nThese practices are generally considered safe for healthy people, though some people feel more anxious or notice intrusive thoughts while doing them. Rare reports describe worsening symptoms in people with epilepsy, certain psychiatric conditions or a history of trauma."
+    },
+    {
+      "id": "a-steady-sleep-rhythm",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "sourceDate": null,
+      "topic": "Sleep",
+      "imageAsset": "NourishRest",
+      "headline": "What a steady sleep rhythm looks like",
+      "summary": "NHLBI recommends allowing enough time for sleep, keeping bed and wake times reasonably consistent, and making the period before bed quieter and less brightly lit. These are general sleep habits, not a guarantee of better sleep.",
+      "details": "The National Heart, Lung, and Blood Institute's list starts with time: allow enough of it for sleep, and go to bed and wake up at about the same times, keeping weeknights and weekends within about an hour of each other. Use the hour before bed for quiet time, away from intense exercise and bright screens.\n\nOther habits on the list: skip heavy meals and alcohol close to bedtime (a light snack is fine), avoid nicotine and caffeine, whose effects can last up to eight hours, and spend time outside and be active during the day. Keep the bedroom quiet, cool and dark. Adult naps are best kept to 20 minutes or less, and earlier in the day if night sleep is hard to come by.\n\nThese are general habits rather than a guarantee, and the institute suggests talking with a doctor if sleep problems continue."
+    },
+    {
+      "id": "sleep-and-focus",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+      "sourceDate": null,
+      "topic": "Attention",
+      "headline": "What sleep has to do with focus",
+      "summary": "Insufficient sleep can make it harder to learn, focus, make decisions, or respond quickly. Difficulty focusing alone does not tell you whether sleep is the cause.",
+      "details": "According to the National Heart, Lung, and Blood Institute, sleep deficiency can leave you tired during the day and unrefreshed on waking. It can make it harder to learn, focus and react, and can affect decisions, problem-solving, memory and emotional control. People short on sleep tend to take longer to finish tasks, react more slowly and make more mistakes, while studies show a good night's sleep helps learning and problem-solving.\n\nThe effects add up. After several nights of losing one to two hours each, functioning can suffer as if you hadn't slept for a day or two. Drowsy driving can impair a driver as much as, or more than, being drunk.\n\nDifficulty focusing on its own doesn't show that sleep is the cause."
+    },
+    {
+      "id": "what-happens-during-sleep",
+      "sourceName": "National Heart, Lung, and Blood Institute",
+      "sourceURL": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "sourceDate": null,
+      "topic": "Sleep",
+      "headline": "What happens after you fall asleep?",
+      "summary": "Sleep cycles through REM and non-REM phases, with deep non-REM sleep usually more prominent earlier and REM taking up more time later. The balance changes over the night, and brief awakenings between cycles can occur.",
+      "details": "Through the night you cycle between non-REM and REM sleep. A cycle starts over every 80 to 100 minutes, usually four to six times a night, and you may wake briefly between cycles.\n\nNon-REM has three stages. Stage 1 is the transition from wakefulness, stage 2 means you are asleep, and stage 3 is deep, slow-wave sleep, which is more common early in the night. In REM sleep the eyes twitch, brain activity looks similar to being awake, dreaming usually happens and the muscles go limp. REM takes up more time later in the night. The body doesn't regulate its temperature well during REM, so people get less of it in colder temperatures.\n\nThe mix changes with age: newborns spend more time in REM, and slow-wave sleep drops sharply in the teenage years."
+    },
+    {
+      "id": "movement-and-wellbeing",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/physical-activity-basics/benefits/index.html",
+      "sourceDate": "2025-12-04",
+      "topic": "Movement",
+      "headline": "What a single bout of movement can change",
+      "summary": "CDC distinguishes immediate effects of moderate to vigorous movement, such as reduced short-term feelings of anxiety in adults, from longer-term benefits of regular activity. These general findings do not predict how any individual session will feel.",
+      "details": "The Centers for Disease Control and Prevention separates what a single session can do from what regular activity builds over time. Some brain benefits show up right after moderate-to-vigorous activity, including better thinking in children ages 6 to 13 and less short-term anxiety in adults.\n\nOver the long run, regular activity can help keep thinking, learning and judgment skills sharp with age, may lower the risk of depression and anxiety, and can improve sleep. The CDC also lists lower risks of heart disease, type 2 diabetes, several cancers and hip fracture. For keeping weight steady it points to working up to 150 minutes of moderate activity a week, while noting that people's needs vary greatly.\n\nThese are population-level findings, so they don't predict how any one session will feel. The CDC describes moderate activity such as brisk walking as generally safe for most people."
+    },
+    {
+      "id": "making-room-for-movement",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html",
+      "sourceDate": "2025-12-04",
+      "topic": "Movement",
+      "headline": "Movement can add up across the week",
+      "summary": "Adult physical activity guidance allows aerobic activity to be spread throughout the week rather than completed in one block, and CDC describes some activity as better than none. This is population-level guidance, not a personal prescription.",
+      "details": "The Physical Activity Guidelines for Americans call for adults to get 150 minutes a week of moderate-intensity activity, such as brisk walking, plus two days of muscle-strengthening. Those minutes can be split up, for example 30 minutes on five days, and any moderate or vigorous aerobic activity counts.\n\nThe CDC's sample weeks show the flexibility: five 30-minute brisk walks plus two days of weight training; three 25-minute jogs, 75 minutes of vigorous activity, plus weights; or a mix of walks and shorter jogs that adds up to the same amount. Choosing activities you enjoy and tracking the week can help.\n\nSome activity is better than none. This is population guidance rather than a personal plan, and the CDC suggests that adults with a chronic condition talk with a doctor first."
+    },
+    {
+      "id": "what-makes-a-connection",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/social-connectedness/about/index.html",
+      "sourceDate": "2024-05-15",
+      "topic": "Social connection",
+      "imageAsset": "NourishConnection",
+      "headline": "What makes a relationship feel connected?",
+      "summary": "CDC describes social connection through the structure, purpose, and quality of relationships, including belonging and support. A simple count of contacts misses part of the picture, and connection needs vary between people.",
+      "details": "The CDC describes social connection along three lines: structure (how many relationships and roles you have, and how varied they are), function (what those relationships do for you) and quality (how positive or strained they feel). Social connectedness is the degree to which you have the number, quality and variety of relationships you want, and feel you belong and are supported.\n\nRelationships can offer emotional support as well as practical help, like a ride to an appointment or childcare at short notice. The CDC links high-quality relationships with lower risks of heart disease, stroke, dementia, depression and anxiety, and with better stress management and sleep. Neighborhoods, schools, workplaces and parks can build trust and ease loneliness.\n\nThe page speaks in general terms, without effect sizes, and the right amount of connection differs from person to person."
+    },
+    {
+      "id": "small-acts-of-connection",
+      "sourceName": "Centers for Disease Control and Prevention",
+      "sourceURL": "https://www.cdc.gov/social-connectedness/improving/index.html",
+      "sourceDate": "2024-05-15",
+      "topic": "Social connection",
+      "headline": "Making room for small moments of connection",
+      "summary": "CDC offers examples such as checking in with someone, sharing an activity already in a routine, or joining a group around a common interest. These examples can be adapted to different circumstances and carry no promise of a particular health outcome.",
+      "details": "The CDC notes that there are no official guidelines for social connection, then offers ideas. Make time to contact people who care about you, reach out across a broad network, and join a group built around a shared interest. Connection runs both ways: ask for help, support others and express gratitude.\n\nQuality matters too. Working through conflict and cutting back on screen time that crowds out time together can help. Other ideas include volunteering, getting involved in the community, joining a community garden, getting to know neighbors and spending time in nature.\n\nThe CDC acknowledges that connecting can be harder with poor health, money worries or living alone, and suggests talking with a professional when loneliness or stress weighs on you. The examples are meant to be adapted, with no promised health outcome."
+    },
+    {
+      "id": "recognizing-everyday-stress",
+      "sourceName": "National Institute of Mental Health",
+      "sourceURL": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "sourceDate": null,
+      "topic": "Stress",
+      "headline": "Everyday stress: what the term describes",
+      "summary": "The National Institute of Mental Health describes stress as a mental or physical response to an external cause. A stressor can be brief or recur over time. That distinction helps describe everyday demands; it is not a diagnosis.",
+      "details": "The National Institute of Mental Health describes stress as a physical or mental response to an external cause. A stressor can be a one-time or short-term event, or something that repeats over a long time. Stress usually eases once the situation is resolved, and it can be positive as well as negative.\n\nAnxiety is related but different: it is the body's reaction to stress and can appear without any current threat, as persistent dread that gets in the way of life. The two share symptoms such as worry, tension, headaches, high blood pressure and lost sleep. Coping ideas include journaling, relaxation or mindfulness apps, exercise and regular meals, a sleep routine, limiting caffeine and leaning on supportive people. Finding what helps can take trial and error.\n\nThese are general descriptions, not a diagnosis. The institute suggests getting help if symptoms persist or interfere with daily life; in the U.S., 988 takes calls and texts."
+    }
+  ],
+  "nextPage": null
+}

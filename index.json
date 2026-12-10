@@ -11,7 +11,8 @@
       "topic": "Meditation",
       "imageAsset": "NourishStillness",
       "headline": "Catching the mind mid-wander",
-      "summary": "In a small brain imaging study, 14 experienced meditators pressed a button when they noticed their attention had drifted from their breath. Researchers used those moments to distinguish wandering, noticing, shifting attention and focusing. Those categories describe the study, and everyday meditation can feel quite different."
+      "summary": "In a small brain imaging study, 14 experienced meditators pressed a button when they noticed their attention had drifted from their breath. Researchers used those moments to distinguish wandering, noticing, shifting attention and focusing. Those categories describe the study, and everyday meditation can feel quite different.",
+      "details": "Fourteen meditation practitioners did breath-focused meditation inside an fMRI scanner. Each time they realized their mind had wandered, they pressed a button and brought their attention back to the breath. The researchers then built four intervals around each press: mind wandering, becoming aware of it, shifting attention back, and staying focused.\n\nMind wandering lined up with activity in the default mode network, regions linked to inward, self-generated thought. The moment of noticing involved the salience network, and shifting and sustained attention engaged parts of the executive network. Activity in these phases also varied with each person's lifetime meditation experience.\n\nThe authors point out that a button press only roughly marks when awareness arrives, and nobody can say exactly when focus slipped. The four intervals are a research model, not fixed stages or timings for everyday practice."
     },
     {
       "id": "a-blue-sunset-on-mars",
@@ -21,6 +22,7 @@
       "topic": "Space",
       "headline": "Why a sunset on Mars can look blue",
       "summary": "NASA’s Curiosity rover saw a blue glow around the setting Sun in Gale Crater in 2015. Fine Martian dust scatters different colors in different directions, leaving blue light concentrated near the Sun.",
+      "details": "Curiosity recorded this sunset at the end of its 956th Martian day, April 15, 2015, from Gale Crater. It was the first sunset the rover had seen in color. The image came from the left eye of its Mast Camera, with colors calibrated and white-balanced to remove camera artifacts. NASA notes the camera sees color much as our eyes do, though it is a little less sensitive to blue.\n\nFine dust in the Martian air lets blue light pass through more efficiently than longer wavelengths. Blue therefore stays close to the Sun's part of the sky, while yellow and red light scatter more widely. The effect is strongest near sunset, when sunlight crosses a longer path through the atmosphere.\n\nThe blue glow belongs to the sky around the setting Sun, not to the whole Martian sky.",
       "imagePath": "images/mars-sunset-8747e344addd02ef.jpg"
     },
     {
@@ -30,7 +32,8 @@
       "sourceDate": null,
       "topic": "Learning",
       "headline": "How long should a review wait?",
-      "summary": "More than 1,350 participants learned facts and reviewed them after different gaps. When the test was farther away, a longer gap generally helped people remember. The study used facts, so it offers no universal schedule for learning a skill."
+      "summary": "More than 1,350 participants learned facts and reviewed them after different gaps. When the test was farther away, a longer gap generally helped people remember. The study used facts, so it offers no universal schedule for learning a skill.",
+      "details": "Published in Psychological Science in 2008, the experiment taught more than 1,350 people a set of facts. They reviewed the material after a gap of up to three and a half months, then took a final test after a further delay of up to a year.\n\nAt every test delay, stretching the gap first raised final scores and then slowly lowered them. The best gap grew as the test moved farther away. As a share of that delay, though, it shrank: roughly 20 to 40 percent of a one-week delay, but only about 5 to 10 percent of a one-year delay. The authors argue that many common study schedules are far from efficient.\n\nThe study used facts, so it gives no universal schedule for skills, languages or other kinds of learning."
     },
     {
       "id": "three-hearts-one-octopus",
@@ -39,7 +42,8 @@
       "sourceDate": null,
       "topic": "Ocean life",
       "headline": "Why an octopus has three hearts",
-      "summary": "Two hearts pump blood to the gills, where it picks up oxygen. The third sends that oxygen-rich blood through the rest of the body."
+      "summary": "Two hearts pump blood to the gills, where it picks up oxygen. The third sends that oxygen-rich blood through the rest of the body.",
+      "details": "NOAA's comparison starts with size: the blue whale has the biggest heart, but an octopus has three.\n\nThe three divide the work. Two hearts pump blood to the gills, where it picks up oxygen from the water. The third heart then circulates that oxygen-rich blood through the rest of the body.\n\nThe NOAA story pictures a deepwater octopus filmed in Hudson Canyon during a 2021 expedition with a remotely operated vehicle. The source explains how the three hearts share the job; it doesn't support popular claims about what any one heart does while an octopus swims or crawls."
     },
     {
       "id": "sleeping-on-the-wing",
@@ -48,7 +52,8 @@
       "sourceDate": null,
       "topic": "Animal sleep",
       "headline": "Frigatebirds catch sleep in flight",
-      "summary": "Brain recordings showed great frigatebirds sometimes sleeping over the ocean with one or both brain hemispheres asleep. They slept much less in flight than on land, and the findings do not show that all flying birds do this."
+      "summary": "Brain recordings showed great frigatebirds sometimes sleeping over the ocean with one or both brain hemispheres asleep. They slept much less in flight than on land, and the findings do not show that all flying birds do this.",
+      "details": "Many birds fly non-stop for days, and it was long assumed they slept on the wing with one eye closed and one half of the brain at a time. Until this 2016 study, sleep had never actually been shown in a flying bird.\n\nThe researchers recorded brain activity from great frigatebirds flying over the ocean for up to 10 days. The birds did sleep in flight, sometimes with one hemisphere at a time and sometimes with both at once. But they slept only about 41 minutes a day in the air, around 7 percent of their sleep on land.\n\nThe authors suggest that staying alert in flight usually matters more than the rest half-brain sleep allows. The results come from one seabird species and don't show that all flying birds sleep this way."
     },
     {
       "id": "how-a-raindrop-sends-up-a-spray",
@@ -58,6 +63,7 @@
       "topic": "Weather",
       "headline": "Raindrops launch a tiny spray",
       "summary": "High-speed recordings showed drops hitting porous surfaces trapping tiny bubbles that burst and send smaller droplets into the air. Researchers proposed this as one way earthy smells may travel after light rain, but the lab work demonstrated the spray mechanism rather than measuring every source of rain scent.",
+      "details": "MIT engineers Cullen Buie and Youngsoo Joung filmed raindrops with high-speed cameras in about 600 experiments on 28 surfaces: 12 engineered materials and 16 soil samples, including soil from the MIT campus, the Charles River and Nahant Beach. A drop landing on a porous surface traps tiny air bubbles that rise and burst out of it as a spray of even smaller droplets.\n\nBy changing how far the drops fell, the team mimicked different rain intensities. Light and moderate rain released more of these droplets than heavy rain, and the amount could be predicted from a drop's speed and how permeable the surface was.\n\nBuie offers the mechanism as one hypothesis for how earthy rain smells travel. The team also suspected the droplets could carry bacteria or viruses, but that follow-up work was still under way. The paper appeared in Nature Communications.",
       "imagePath": "images/rain-on-soil-f049e40bcb0dfc10.jpg"
     },
     {
@@ -67,7 +73,8 @@
       "sourceDate": null,
       "topic": "Pollinators",
       "headline": "Why some bees buzz at tomato flowers",
-      "summary": "Some bees vibrate flowers to shake pollen out of tiny openings in the anthers. Tomato flowers are a familiar example of this process, called buzz pollination."
+      "summary": "Some bees vibrate flowers to shake pollen out of tiny openings in the anthers. Tomato flowers are a familiar example of this process, called buzz pollination.",
+      "details": "In buzz pollination, which ecologists call sonication, a bee holds on to a flower and rapidly vibrates its flight muscles. The whole flower shakes, and pollen flows out of small openings in the anthers, a bit like shaking a salt shaker.\n\nBumble bees buzz tomato flowers so effectively that greenhouses growing tomatoes year-round keep bumble bee nests. Tomatoes offer plenty of pollen but no nectar, so the bees are given sugar water. Cranberries, blueberries, eggplants and other members of the tomato family also need buzz pollination, and the southeastern blueberry bee is named for its work on blueberry flowers.\n\nHoney bees do not buzz-pollinate, and many other plants release pollen without any vibration."
     },
     {
       "id": "the-moon-laser-echo",
@@ -76,7 +83,8 @@
       "sourceDate": "1989-07-17",
       "topic": "Space",
       "headline": "Laser echoes track the Moon's retreat",
-      "summary": "Astronomers measure the distance to the Moon by timing laser pulses that bounce off reflectors on its surface. Years of measurements show the Moon’s orbit gradually widening. Its distance also naturally varies within each orbit."
+      "summary": "Astronomers measure the distance to the Moon by timing laser pulses that bounce off reflectors on its surface. Years of measurements show the Moon’s orbit gradually widening. Its distance also naturally varies within each orbit.",
+      "details": "Apollo 11 left a retroreflector on the Moon: a 46-centimetre panel of 100 glass corner cubes that send light straight back and need no power. Observatories in Texas, on Maui and near Grasse, France, fired lasers at it and timed the round trip. By the time the beam reached the Moon it had spread to about a mile wide, and in good conditions only about one photon came back every few seconds. Three more reflectors were later placed on the Moon.\n\nBy 1989 the measurements were accurate to about three centimetres. They showed the Moon moving away at about 3.7 centimetres a year, and also helped track Earth's drifting plates, changes in the length of the day and predictions of Einstein's relativity.\n\nThe slow retreat is separate from the ordinary change in distance within each orbit."
     },
     {
       "id": "why-snow-crystals-come-in-sixes",
@@ -85,7 +93,8 @@
       "sourceDate": null,
       "topic": "Weather",
       "headline": "Snow's sixfold pattern takes many shapes",
-      "summary": "Water molecules arrange themselves in ice in a pattern that gives a single snow crystal sixfold symmetry. Temperature and humidity along its path influence whether it becomes a plate, needle or branched form, so the familiar six-point star is only one appearance."
+      "summary": "Water molecules arrange themselves in ice in a pattern that gives a single snow crystal sixfold symmetry. Temperature and humidity along its path influence whether it becomes a plate, needle or branched form, so the familiar six-point star is only one appearance.",
+      "details": "A snowflake begins when a very cold water droplet freezes onto a speck of pollen or dust in the sky. Water vapor then freezes onto that crystal and builds its arms. The sixfold symmetry comes from the orderly way water molecules arrange themselves as ice.\n\nTemperature mostly decides the basic shape, with humidity playing a smaller part. NOAA's examples: long, needle-like crystals form around 23°F (−5°C), and very flat plates around 5°F (−15°C). The finer detail of each arm depends on the conditions the crystal meets as it falls, and the arms match because they grow through those conditions together.\n\nEach crystal takes a slightly different path through the air, which is why no two end up exactly alike."
     },
     {
       "id": "a-hummingbird-in-torpor",
@@ -94,8 +103,9 @@
       "sourceDate": "1970-04-17",
       "topic": "Animal biology",
       "headline": "A hummingbird turns down its metabolism",
-      "summary": "Researchers measured body temperature and oxygen use in purple-throated caribs during torpor, a temporary state of lowered temperature and metabolism. The birds maintained a lower body temperature across a range of air temperatures, with oxygen use rising when the air grew colder below that range. The experiment covered one species under specific conditions."
+      "summary": "Researchers measured body temperature and oxygen use in purple-throated caribs during torpor, a temporary state of lowered temperature and metabolism. The birds maintained a lower body temperature across a range of air temperatures, with oxygen use rising when the air grew colder below that range. The experiment covered one species under specific conditions.",
+      "details": "Torpor is a temporary state of lowered body temperature and metabolism. In this 1970 study, published in Science, researchers measured the purple-throated carib (Eulampis jugularis), a West Indian hummingbird, at rest and in torpor.\n\nIn torpor, the birds held their body temperature at about 18 to 20°C while the surrounding air ranged from 2.5 to 18°C. Below 18°C, their oxygen use rose steadily as the air got colder, showing they were regulating that lower temperature rather than simply cooling down. At rest, they regulated their bodies at about 40°C.\n\nThe study measured one species under specific conditions, so it doesn't describe how every hummingbird uses torpor."
     }
   ],
-  "nextPage": "editions/0a593d1d1278bf5ec7ac/2.json"
+  "nextPage": "editions/1da991f842df58e11c46/2.json"
 }
