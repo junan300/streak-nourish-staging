@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "edition": "December 17–23, 2026",
+  "articles": [
+    {
+      "id": "meditation-opioid-blockade-2016",
+      "sourceName": "Journal of Neuroscience",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792946/",
+      "sourceDate": "2016-03-16",
+      "topic": "Meditation research",
+      "imageAsset": "NourishStillness",
+      "headline": "Mindfulness eased lab pain even with opioids blocked",
+      "summary": "After four short mindfulness sessions, volunteers rated a heat stimulus as less intense and less unpleasant while meditating. Blocking opioid receptors with naloxone didn't undo that, pointing to another pathway. This was a lab study in healthy adults, not a treatment for chronic pain.",
+      "details": "Researchers randomly assigned 78 healthy, pain-free adults to four 20-minute mindfulness training sessions or to matched sessions listening to a book. Participants then rated heat-induced pain while meditating or resting, after receiving either saline or naloxone, a drug that blocks opioid receptors.\n\nThe mindfulness groups reported lower pain intensity and unpleasantness, and naloxone did not significantly reverse those reductions. That suggests the effect in this laboratory setting relied at least partly on something other than the body's own opioids.\n\nThe study doesn't identify which pathway was involved, and it doesn't show that meditation can replace treatment for chronic pain. Which drug people received was blinded, but whether they meditated or listened to a book could not be fully hidden from them."
+    },
+    {
+      "id": "nature-venus-rotation",
+      "sourceName": "NASA Space Place — All About Venus",
+      "sourceURL": "https://spaceplace.nasa.gov/all-about-venus/en/",
+      "sourceDate": null,
+      "topic": "Space",
+      "headline": "On Venus, one spin takes longer than one year",
+      "summary": "Venus takes about 243 Earth days to rotate once and about 225 to circle the Sun. It also spins the opposite way to Earth, so the Sun would rise in the west.",
+      "details": "NASA's Space Place explainer gives Venus two unusual clocks. Measured against the stars, the planet takes about 243 Earth days to spin once, while a full orbit of the Sun takes about 225 Earth days. Its slow spin also runs opposite to Earth's, so from the surface the Sun would rise in the west.\n\nThat 243-day figure is not the length of a Venus day in the everyday sense. Because the planet keeps moving along its orbit while it turns, the time from one sunrise to the next is about 117 Earth days.\n\nThis is a long-standing planetary fact rather than a new finding; the page was last updated in March 2024."
+    },
+    {
+      "id": "smell-breath-patterns-2024",
+      "sourceName": "Nature Communications",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496694/",
+      "sourceDate": "2024-10-22",
+      "topic": "Health science",
+      "headline": "People who can smell slip tiny sniffs into ordinary breaths",
+      "summary": "A wearable airflow logger followed people born without a sense of smell and people who can smell for a day. Breathing rates matched, but those who could smell took more small extra peaks within each breath while awake, possibly built-in sniffing.",
+      "details": "Researchers fitted a small wearable device that logs nasal airflow to 21 adults born without a sense of smell and 31 adults who could smell, and recorded their breathing through 24 hours of ordinary life.\n\nOverall breathing rates did not differ significantly between the groups. But while awake, people who could smell showed more small peaks within their inhalations. The researchers think these may be exploratory sniffing folded into normal breaths.\n\nThis was a small comparison of people with lifelong smell loss, not a test of breathing exercises, and it doesn't show that changing how you sniff affects health. The findings may not apply to smell lost later through infection or injury."
+    },
+    {
+      "id": "nature-whale-bubble-nets",
+      "sourceName": "University of Hawaiʻi at Mānoa — Humpback whales wield tools to ensure their survival",
+      "sourceURL": "https://manoa.hawaii.edu/news/article.php?aId=13406",
+      "sourceDate": "2024-08-21",
+      "topic": "Ocean life",
+      "headline": "Humpback whales build adjustable nets out of bubbles",
+      "summary": "Tags and drones showed solitary humpbacks in southeast Alaska blowing bubble nets with inner rings and tuning their size, depth and spacing. The university reports this let them catch up to seven times more krill in a dive without extra effort.",
+      "details": "Researchers attached suction-cup tags to solitary humpback whales feeding on krill in southeast Alaska and filmed them from drones. The whales released bubbles to form nets, complete with internal rings.\n\nThe whales didn't make the same net every time. They adjusted the number of rings, the net's size and depth, and the spacing of the bubbles. According to the University of Hawaiʻi at Mānoa, this let them take up to seven times more prey in a single feeding dive without spending extra energy. In effect, a whale makes a temporary tool from its own breath and modifies it.\n\nThe observations come from solitary bubble-netting whales in one Alaskan population. Not every humpback feeds this way, and not every dive brings sevenfold gains."
+    },
+    {
+      "id": "meditation-brain-structure-2022",
+      "sourceName": "Science Advances",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122316/",
+      "sourceDate": "2022-05-20",
+      "topic": "Meditation research",
+      "headline": "Eight weeks of mindfulness didn't measurably reshape the brain",
+      "summary": "Brain scans from 218 beginners in two randomized trials showed no mindfulness-specific changes in gray matter or cortical thickness after an eight-week course. The result cautions against promising brain growth from a short program.",
+      "details": "Researchers combined two randomized trials with structural MRI scans from 218 people new to meditation. Each was assigned to an eight-week mindfulness-based stress reduction course, a matched active program without mindfulness, or a waitlist.\n\nThe scans showed no mindfulness-specific differences in changes to gray-matter volume, gray-matter density or cortical thickness. A small link between practice time and the right amygdala didn't hold up when the analysis was checked in other ways, so it shouldn't be read as a dose effect.\n\nThe study tested one course in unusually healthy participants. It doesn't cover other meditation styles, longer training, microscopic changes or every psychological outcome, and its results may not apply to clinical groups."
+    },
+    {
+      "id": "nature-bumblebee-object-play",
+      "sourceName": "Queen Mary University of London — First-ever study shows bumble bees ‘play’",
+      "sourceURL": "https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html",
+      "sourceDate": "2022-10-27",
+      "topic": "Animal behavior",
+      "headline": "Bumblebees roll tiny balls with no reward in sight",
+      "summary": "Given a clear path to food, bumblebees often detoured to roll small wooden balls, some again and again, with no reward for it. Younger bees rolled more, and researchers interpreted the behavior as play.",
+      "details": "In an arena experiment reported in Animal Behaviour in 2022, 45 bumblebees could take a clear route to food or detour to small wooden balls. Individual bees rolled the balls anywhere from once to 117 times, without training and without food for rolling. Younger bees rolled more than older ones.\n\nIn another experiment, 42 bees came to prefer the color of a chamber where they had found movable balls, even after the balls were removed. The researchers designed controls to rule out feeding, mating and clearing obstacles as explanations, and interpreted the rolling as object play.\n\nThe experiments show the behavior, not the experience behind it: they can't tell us what a bee feels."
+    },
+    {
+      "id": "reindeer-retinal-mirrors-2013",
+      "sourceName": "Proceedings of the Royal Society B",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3826237/",
+      "sourceDate": "2013-12-22",
+      "topic": "Arctic wildlife",
+      "headline": "Reindeer eyes shift from gold to blue for the Arctic winter",
+      "summary": "The reflective layer behind a reindeer's retina is golden in summer and deep blue in winter. The winter change comes with greater sensitivity to light, which may help in the long darkness at some cost to sharpness.",
+      "details": "The tapetum lucidum is a reflective layer behind the retina. In Arctic reindeer from northern Norway, researchers found it looked golden in summer animals and deep blue in winter ones, and the winter animals' retinas were more sensitive to light.\n\nThe color shift went along with collagen fibers in the reflective layer packing more closely together, which changes the wavelength it reflects. The authors propose that more light scattering through the light-sensing cells raises sensitivity during the months of darkness, at a cost to visual sharpness.\n\nThis is a change inside the eye, not an eye color you would see in a photo. The paper studied reindeer and doesn't show that all deer adapt this way."
+    },
+    {
+      "id": "cartilage-turnover-2019",
+      "sourceName": "Science Advances",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6785252/",
+      "sourceDate": "2019-10-09",
+      "topic": "Human biology",
+      "headline": "Ankle cartilage renews faster than hip cartilage",
+      "summary": "Using chemical changes in proteins as molecular clocks, scientists estimated that cartilage proteins turn over fastest in the ankle, less in the knee and least in the hip. That points to regional differences in upkeep, not to adults regrowing a joint.",
+      "details": "Proteins pick up small chemical changes as they age, and scientists used those changes as molecular clocks to estimate how quickly proteins in human cartilage are replaced. They studied 18 specimens collected during surgery, sampling three depths from each.\n\nFor most of the measured proteins, turnover was highest in the ankle, intermediate in the knee and lowest in the hip. Cartilage near the joint surface also turned over more than deeper layers.\n\nThe findings suggest regional differences in how cartilage is maintained. They don't show that adults can regrow a whole joint, and no treatment or reversal of osteoarthritis was tested. The estimates apply to the proteins studied; the collagen framework itself renews very slowly."
+    },
+    {
+      "id": "nature-tardigrade-reversible-gel",
+      "sourceName": "Protein Science — Labile assembly of a tardigrade protein induces biostasis",
+      "sourceURL": "https://onlinelibrary.wiley.com/doi/10.1002/pro.4941",
+      "sourceDate": "2024-03-19",
+      "topic": "Microscopic life",
+      "headline": "A tardigrade protein that gels to put cells on pause",
+      "summary": "Tardigrades survive drying by entering a state called biostasis. A 2024 study found one of their proteins forms gels that slow molecular motion and protect cell contents, and in human cells the effect reversed after recovery.",
+      "details": "Tardigrades are tiny animals that can survive drying out by entering biostasis, a kind of suspended state. Researchers studied one of their proteins, CAHS D, and found that it assembles into networks and gels.\n\nPurified gels slowed molecular motion and helped protect sensitive biological material during drying. In cultured human cells under osmotic stress, the protein formed networks linked to lower metabolic activity and better survival. After recovery, the networks dissolved and metabolism returned to normal levels.\n\nThe cell experiments used engineered cells in a dish under osmotic stress, not people, and no human treatment was tested. Tardigrades aren't indestructible, and nothing here points to an anti-aging effect."
+    },
+    {
+      "id": "nature-flamingo-pink-food",
+      "sourceName": "Smithsonian's National Zoo and Conservation Biology Institute — Why Are Flamingos Pink?",
+      "sourceURL": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+      "sourceDate": "2021-06-29",
+      "topic": "Birds",
+      "headline": "Flamingos turn pink from what they eat, slowly",
+      "summary": "Flamingo chicks hatch with white-grey down. Over several years, pigments from the algae and brine shrimp they eat color their feathers pink.",
+      "details": "Flamingo chicks hatch covered in white-grey down and take several years to gain their familiar pink. The color comes from carotenoids, natural pigments made by plants and also found in the microscopic algae that brine shrimp eat. Flamingos process the pigments from algae and shrimp, and those pigments color their feathers.\n\nThey feed in an unusual position too: head upside down, using the tongue to pump water through the bill while comb-like plates trap the food.\n\nThe pink builds up through the bird's own processing over time. It isn't an instant dye from one meal, not all of their food is pink, and chicks don't hatch pink."
+    }
+  ],
+  "nextPage": "3.json"
+}

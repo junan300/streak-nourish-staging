@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "edition": "December 17–23, 2026",
+  "leadStartsOn": "2026-12-17",
+  "articles": [
+    {
+      "id": "mind-wandering-happiness-2010",
+      "sourceName": "Harvard Gazette (Science study)",
+      "sourceURL": "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/",
+      "sourceDate": "2010-11-12",
+      "topic": "Attention and mood",
+      "imageAsset": "NourishStillness",
+      "headline": "Our minds drift almost half the time, and a phone app caught it happening",
+      "summary": "An iPhone app pinged 2,250 volunteers at random moments and found their minds wandering 46.9 percent of the time. People tended to feel less happy while their minds wandered. The data were observational, so which came first is suggested rather than proven.",
+      "details": "Harvard psychologists Matthew Killingsworth and Daniel Gilbert built an iPhone web app that contacted volunteers at random moments. It asked what they were doing, whether they were thinking about it or about something else, and how happy they felt. About 250,000 answers came from 2,250 people aged 18 to 88.\n\nMinds were wandering 46.9 percent of the time on average, and at least 30 percent of the time in every one of 22 everyday activities but one. People were less happy while their minds wandered. Mind-wandering explained about 10.8 percent of momentary happiness, compared with about 4.6 percent for the activity itself.\n\nThe participants were volunteers, and this was an observational study rather than an experiment. Time-lag analyses pointed to wandering coming before the dip in mood, but that suggests a direction rather than proving one."
+    },
+    {
+      "id": "earth-closest-to-sun-in-winter",
+      "sourceName": "NASA Space Place",
+      "sourceURL": "https://spaceplace.nasa.gov/seasons/en/",
+      "sourceDate": null,
+      "topic": "Earth and the seasons",
+      "headline": "Northern winter arrives just as Earth swings closest to the Sun",
+      "summary": "December is cold in the Northern Hemisphere even though Earth is nearest the Sun in January. NASA explains that the tilt of Earth's axis, not its distance from the Sun, makes the seasons. This is a short general explainer, so it gives months rather than exact dates.",
+      "details": "Earth's axis is tilted, and as the planet travels around the Sun that tilt keeps pointing the same way in space. Around June the North Pole leans toward the Sun; around December the South Pole does. That lean is what brings northern winter in December.\n\nEarth's orbit is not a perfect circle, so its distance from the Sun does change. According to NASA Space Place, the closest point, called perihelion, comes in January and the farthest, aphelion, in July. Compared with how far away the Sun is, that change makes little difference to our weather.\n\nThe page is a brief explainer for general readers. It names months rather than exact dates or distances, and it does not go into how the changing distance affects other parts of the climate system."
+    },
+    {
+      "id": "daily-steps-mortality-2022",
+      "sourceName": "The Lancet Public Health",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+      "sourceDate": null,
+      "topic": "Walking and health",
+      "headline": "Fifteen studies of step counts found a link with longer life that leveled off by age",
+      "summary": "Pooling 15 cohorts with nearly 47,500 adults, researchers found more daily steps were linked with a lower risk of death, until about 6,000–8,000 steps for people 60 and older and 8,000–10,000 for younger adults. The studies were observational, so they cannot show that steps caused the difference.",
+      "details": "An international group pooled 15 studies in which adults wore devices that counted their steps. Together they included 47,471 people, 3,013 of whom died over a median follow-up of about seven years. The work was funded by the US Centers for Disease Control and Prevention.\n\nCompared with the quarter of people who took the fewest steps, a median of about 3,500 a day, the other groups had progressively lower risk of death from any cause. The decline levelled off at around 6,000 to 8,000 steps a day for adults 60 and older and 8,000 to 10,000 for younger adults. Faster stepping showed weaker or mixed links once total steps were counted.\n\nThe authors stress that causal conclusions cannot be drawn. Steps were measured only once, other differences between people may remain, and all studies came from high-income countries with mostly White volunteers."
+    },
+    {
+      "id": "arctic-tern-longest-migration-2010",
+      "sourceName": "PNAS",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/20080662/",
+      "sourceDate": "2010-01-11",
+      "topic": "Animal migration",
+      "headline": "Tiny trackers followed Arctic terns on the longest migration known for any animal",
+      "summary": "Researchers fitted 11 Arctic terns with 1.4-gram trackers and found some flew more than 80,000 km in a year, between Arctic breeding grounds and the Southern Ocean. The birds rode global wind systems and paused at a newly found stopover in the North Atlantic. The tracks come from a small number of birds from two colonies.",
+      "details": "Arctic terns weigh under 125 grams, yet earlier sightings suggested they might make the longest seasonal journey of any animal. To check, scientists attached miniature 1.4-gram geolocators to 11 terns at breeding colonies in Greenland and Iceland.\n\nSome birds travelled more than 80,000 km in a year. The tracks confirmed their main wintering region and revealed a previously unknown stopover in the open North Atlantic. Heading south, birds from the same colony followed either the African or the South American coast, but they all returned on a similar S-shaped path, crossing the Atlantic from east to west near the equator. They favoured rich feeding waters and used prevailing winds to save energy.\n\nThe study tracked only a handful of birds from two breeding populations, so other colonies may travel differently."
+    },
+    {
+      "id": "loving-kindness-positive-emotions-2008",
+      "sourceName": "Journal of Personality and Social Psychology",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156028/",
+      "sourceDate": null,
+      "topic": "Loving-kindness meditation",
+      "imageAsset": "NourishConnection",
+      "headline": "Seven weeks of loving-kindness meditation lifted office workers' everyday good feelings",
+      "summary": "In a workplace experiment, employees who took six loving-kindness meditation classes reported more positive emotions day to day than a waitlist group, and those gains were linked to more social support and life satisfaction. The comparison group received no alternative activity, and all measures were self-reported.",
+      "details": "Psychologist Barbara Fredrickson and colleagues invited employees of a software company in Detroit to take part. People were randomly assigned either to a loving-kindness meditation workshop, six 60-minute group sessions over seven weeks, or to a waitlist that received the same workshop afterwards. The final analysis included 139 people, and both groups filled in daily emotion reports for nine weeks.\n\nMeditators reported growing positive emotions over time. Those gains went along with increases in mindfulness, purpose in life and social support and fewer illness symptoms, which in turn predicted higher life satisfaction and fewer depressive symptoms.\n\nThe waitlist group did no comparable activity, so expectations may have differed between groups, as the authors acknowledge. Everything was self-reported, and 63 people who enrolled were left out, mostly for incomplete data."
+    },
+    {
+      "id": "human-body-faint-glow-2009",
+      "sourceName": "PLOS ONE",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/",
+      "sourceDate": "2009-07-16",
+      "topic": "The body's faint light",
+      "headline": "A supersensitive camera caught the human body giving off a faint daily glow",
+      "summary": "Using a cooled, ultra-sensitive camera, Japanese researchers imaged light from the human body about 1,000 times too weak for our eyes to see. The glow was dimmest in the morning and brightest around 4 pm, and strongest on the face. Only five young men were studied.",
+      "details": "The human body gives off a tiny amount of light, thought to be energy released as cells go about their metabolism. Researchers in Japan photographed it with a highly sensitive camera chilled to very low temperatures. Five healthy men in their 20s sat in complete darkness and were imaged for 20 minutes every three hours from 10 am to 10 pm, over three days.\n\nThe glow was weak in the morning, rose through the afternoon and peaked around 4 pm, when the cheeks gave off about twice as much light as at 10 am. The face was always brighter than the body, especially around the mouth and cheeks.\n\nWith just five volunteers, the results describe a pattern rather than a rule. The link to metabolism and the role of skin pigment are possible explanations the authors suggest, not findings they tested."
+    },
+    {
+      "id": "sleep-brain-clearance-mice-2013",
+      "sourceName": "Science",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3880190/",
+      "sourceDate": "2013-10-18",
+      "topic": "Sleep and the brain",
+      "imageAsset": "NourishRest",
+      "headline": "In sleeping mice, the brain opened up space to rinse away waste",
+      "summary": "Imaging live mice, researchers saw the gaps between brain cells widen by about 60% during sleep, letting fluid flow through and clear the waste protein beta-amyloid faster. The work was done in mice, and whether the same happens in people was not tested.",
+      "details": "Scientists at the University of Rochester watched the brains of live mice with a special microscope and tracked how a small molecule spread through brain tissue. They compared mice that were naturally asleep, anaesthetised or awake.\n\nDuring sleep or anaesthesia, the space between brain cells grew by about 60%. That let much more of the fluid that bathes the brain flow into the tissue: a fluorescent tracer's inflow dropped by about 95% when the same mice were awake. Beta-amyloid, a protein waste product, was also cleared faster during sleep. The authors propose that part of what makes sleep restorative may be this clean-out.\n\nAll the experiments were in mice. The study does not show the same process or its size in people, and the restorative role of the clean-out remains a proposal."
+    },
+    {
+      "id": "awe-walks-older-adults-2020",
+      "sourceName": "Emotion",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034841/",
+      "sourceDate": "2020-09-21",
+      "topic": "Awe and wellbeing",
+      "imageAsset": "NourishStillness",
+      "headline": "Older adults who went looking for awe on short walks smiled more as the weeks passed",
+      "summary": "Older adults who took weekly 15-minute walks while looking for awe reported more joy and kindness-related feelings and less daily distress than those who simply walked. Neither group changed on standard anxiety, depression or life-satisfaction measures, and the study was small.",
+      "details": "Researchers at UC San Francisco and UC Berkeley asked 60 healthy older adults to take a 15-minute outdoor walk each week for eight weeks. Half, chosen at random, were encouraged to notice things that filled them with awe; the others walked as usual. Everyone took a photo of themselves on each walk and rated their feelings, and 52 were included in the analysis.\n\nAwe walkers felt more awe, and their selfies increasingly showed a 'small self' against the scene. They reported more joy and prosocial feelings such as compassion, and their smiles grew more intense. In daily life they reported more prosocial positive emotions and less distress.\n\nAnxiety, depression and life satisfaction did not change in either group. The volunteers were healthy and few, and most results relied on their own reports."
+    },
+    {
+      "id": "alaska-wood-frog-freeze-2013",
+      "sourceName": "Journal of Experimental Biology",
+      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/23966588/",
+      "sourceDate": "2013-09-15",
+      "topic": "Frogs that freeze",
+      "headline": "Alaska's wood frogs survived freezing at -16°C in lab tests",
+      "summary": "Wood frogs from Interior Alaska stockpile sugar and urea for winter and, in the lab, survived being frozen at -16°C and staying frozen for two months at -4°C. Those limits came from laboratory freezing, and how the compounds protect them is still partly a hypothesis.",
+      "details": "Biologists at Miami University in Ohio compared wood frogs from Interior Alaska, near the northern edge of the species' range, with wood frogs from southern Ohio. In winter, the Alaskan frogs more than tripled the glycogen stored in their livers and built up urea and an unidentified substance in their blood.\n\nIn laboratory tests, Alaskan frogs survived freezing down to -16°C, some 10 to 13 degrees colder than the southern frogs tolerate, and lived through two months frozen at -4°C. When frozen, they made glucose and urea, packed them into tissues including the brain, and showed less damage after thawing than Ohio frogs.\n\nThe authors suggest these compounds limit ice formation inside the body, but that explanation is presumed rather than proven. One of the substances remains unidentified, and the survival limits come from the lab rather than the wild."
+    },
+    {
+      "id": "nature-120-minutes-week-2019",
+      "sourceName": "Scientific Reports",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
+      "sourceDate": "2019-06-13",
+      "topic": "Time in nature",
+      "headline": "Two hours a week outdoors in nature went with better reported health in a big English survey",
+      "summary": "Among nearly 20,000 adults in England, those who spent at least 120 minutes in nature the previous week were more likely to report good health and high wellbeing, with no further gain beyond about 200–300 minutes. The survey was a single snapshot, so it cannot show that nature caused the difference.",
+      "details": "Researchers at the University of Exeter analysed a national survey of 19,806 adults in England. People said how much time they had spent in natural places for recreation over the past seven days and rated their health and wellbeing. The analysis accounted for nearby greenspace and other personal and neighbourhood factors.\n\nCompared with people who had no nature contact that week, those reporting 120 minutes or more were more likely to describe good health and high wellbeing. The link peaked at around 200 to 300 minutes. It held for older adults and people with long-term health conditions, and it did not matter whether the time came in one visit or several.\n\nThis was a one-time, self-reported survey, and time in nature explained only a small part of the differences. The authors call for longer-term and experimental studies before drawing firm conclusions."
+    }
+  ],
+  "nextPage": null
+}
