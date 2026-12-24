@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "edition": "December 24–30, 2026",
+  "leadStartsOn": "2026-12-24",
+  "articles": [
+    {
+      "id": "reindeer-red-nose-2012",
+      "sourceName": "The BMJ",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369/",
+      "sourceDate": "2012-12-14",
+      "topic": "Reindeer noses",
+      "headline": "Science once went looking for Rudolph's red nose, and found a dense web of blood vessels",
+      "summary": "Researchers filmed the tiny blood vessels inside the noses of five people and two reindeer. The reindeer had a vessel density 25 percent higher. The study ran in the BMJ's playful Christmas research section, and two animals make a very small sample.",
+      "details": "For the BMJ's Christmas 2012 research, a team from the Netherlands and Norway used a hand-held video microscope to look at living blood vessels inside the nose. They filmed five healthy volunteers in Amsterdam and two lightly anaesthetised adult reindeer in Tromsø.\n\nThe reindeer's nasal lining was packed with looping, hairpin-like capillaries full of red blood cells, and its vessel density was 25 percent higher than in the human noses. In a heat-sensing image taken after a treadmill test, a reindeer's nose showed up as a warm red spot. The authors suggest this rich supply helps protect the nose from freezing and helps regulate the temperature of the brain.\n\nThe measurements were real, while the conclusions about Rudolph and his flying duties were a seasonal joke. Only two reindeer were studied, and the microscope could reach only some surfaces inside the nose."
+    },
+    {
+      "id": "alone-with-thoughts-2014",
+      "sourceName": "Science (author manuscript)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241/",
+      "sourceDate": "2014-07-04",
+      "topic": "The quiet mind",
+      "imageAsset": "NourishStillness",
+      "headline": "Left alone with their thoughts, some people chose a small electric shock instead",
+      "summary": "In 11 studies, people spent 6 to 15 minutes alone with nothing to do but think, and many found it hard to enjoy. In one, 18 of 42 people pressed a button that gave them an electric shock. That study was small, and most of the participants across the series were students.",
+      "details": "Psychologists asked people to put away their phones and belongings and spend a short time in a bare room, entertaining themselves with their thoughts. Across the first six studies, 89 percent rated their mind wandering at or above the midpoint of the scale, even with nothing competing for their attention.\n\nIn a later study, people could press a button for a shock during 15 minutes alone. Twelve of 18 men and six of 24 women did so at least once, though all of them had earlier said they would pay to avoid it. Planning pleasant thoughts in advance did not reliably make the time more enjoyable.\n\nReactions varied, and roughly half of the people in the first six studies rated their enjoyment above the midpoint. Most participants were college students, although adults up to age 77 gave similar answers in one study. The research did not test meditation."
+    },
+    {
+      "id": "parker-solar-probe-closest-pass-2024",
+      "sourceName": "NASA Science",
+      "sourceURL": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+      "sourceDate": "2024-12-27",
+      "topic": "Space",
+      "headline": "On Christmas Eve 2024, a spacecraft flew through the Sun's outer atmosphere",
+      "summary": "NASA's Parker Solar Probe passed 3.8 million miles above the Sun's surface at 430,000 miles per hour, a record for both closeness and speed at the time. A simple signal two days later showed it had survived. NASA's announcement covers the flight itself rather than scientific results from the pass.",
+      "details": "On December 24, 2024, Parker Solar Probe swept through the corona, the Sun's thin outer atmosphere. NASA said it was moving faster than any human-made object ever had. Late on December 26, a beacon tone reached Earth and confirmed that the spacecraft was operating normally.\n\nThe corona can exceed 1 million degrees Fahrenheit, but it is so thin that the probe's carbon foam shield was expected to warm to about 1,800 degrees. Behind the shield, the instruments stay near a comfortable room temperature. To picture the distance, NASA shrinks the gap between the Sun and Earth to a football field: the probe would be four yards from the end zone.\n\nThe announcement came three days after the pass. It confirmed that the spacecraft had made it through, but it did not report findings from the measurements made along the way."
+    },
+    {
+      "id": "sleep-and-the-common-cold-2015",
+      "sourceName": "SLEEP (University research)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4531403/",
+      "sourceDate": "2015-09-01",
+      "topic": "Sleep and health",
+      "imageAsset": "NourishRest",
+      "headline": "Volunteers let scientists give them a cold virus, after a week of sleep tracking",
+      "summary": "Researchers tracked the sleep of 164 healthy adults for a week, then gave them nasal drops containing a cold virus. Those who had slept less than six hours a night had higher odds of a cold than those who slept more than seven. Sleep was observed rather than assigned, so this is a link, not proof of cause.",
+      "details": "Many sleep studies rely on memory. Here, 164 healthy adults aged 18 to 55 wore wrist sensors for seven days. They then went into quarantine, received nasal drops containing a rhinovirus, and were watched for five days. A cold counted only if there was an infection along with objective signs of illness.\n\nCompared with people who slept more than seven hours, the odds of a cold were about four times higher for those who slept five to six hours or less than five. People who slept between six and seven hours were at no clearly greater risk. How broken up the sleep was showed no link with catching a cold. The link held after accounting for existing antibodies, age and other health habits.\n\nThe researchers did not decide how long anyone slept, so something else could be involved. The estimates also have very wide margins, which means the true size of the effect is uncertain."
+    },
+    {
+      "id": "cyclic-sighing-mood-2023",
+      "sourceName": "Cell Reports Medicine",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
+      "sourceDate": "2023-01-10",
+      "topic": "Breathing",
+      "imageAsset": "NourishStillness",
+      "headline": "Five minutes a day of long, slow sighs nudged mood upward in a month-long study",
+      "summary": "In a 28-day study of 108 people, breathing exercises raised positive mood more than mindfulness meditation did, and a pattern of long exhales called cyclic sighing did best. Anxiety in the moment eased about equally in both. The groups were small and practiced at home without supervision.",
+      "details": "Participants, mostly recruited from a Stanford psychology class, were randomly assigned to mindfulness meditation or one of three breathing exercises. Each took five minutes a day. In cyclic sighing, a slow inhale is topped up with a second, shorter one, then followed by a long, full exhale.\n\nAnxiety in the moment and negative feelings eased after practice in both the meditation and breathing groups, with no clear difference between them. Positive feelings rose more with breathwork, and cyclic sighing was the only single exercise clearly ahead of meditation. That group's breathing rate also slowed more.\n\nThe authors list several limits. They could not closely check how people practiced, each group was small, and nobody was followed after the four weeks. General, longer-lasting anxiety did not change significantly in any group, and there was no group that did nothing for comparison."
+    },
+    {
+      "id": "shrew-skulls-shrink-in-winter-2017",
+      "sourceName": "Max Planck Society (Current Biology study)",
+      "sourceURL": "https://www.mpg.de/11667328/shrews-shrink-in-winter-and-regrow-in-spring",
+      "sourceDate": "2017-10-23",
+      "topic": "Animals in winter",
+      "headline": "A shrew's skull shrinks for winter, then partly grows back in spring",
+      "summary": "X-rays of the same wild shrews across the seasons showed their braincases shrinking by an average of 15.3 percent before winter and regrowing by 9.3 percent in spring. The researchers think a smaller body helps the animals get by on scarce food, but the X-rays do not prove the reason.",
+      "details": "A Polish zoologist, August Dehnel, noticed decades ago that shrews caught in winter were smaller. It was unclear whether each animal really shrank or whether the bigger ones simply failed to survive. To find out, researchers in Germany caught common shrews near Lake Constance, fitted them with tiny ID chips and X-rayed their skulls. They released the animals and X-rayed about a third of them again after recapture.\n\nThe individuals themselves were changing. Braincases shrank by an average of 15.3 percent ahead of winter, then regrew by 9.3 percent in spring. Body mass fell by 17.6 percent and later rose by 83.4 percent.\n\nShrews weigh about ten grams and can starve after two to three hours without food. The team suggests that shrinking saves energy in the lean months. That is their interpretation, since the X-rays recorded the change and not its purpose."
+    },
+    {
+      "id": "choir-hearts-in-step-2013",
+      "sourceName": "Frontiers in Psychology",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705176/",
+      "sourceDate": "2013-07-09",
+      "topic": "Music and the heart",
+      "imageAsset": "NourishConnection",
+      "headline": "When a choir breathes together, the singers' hearts speed up and slow down together",
+      "summary": "Swedish researchers tracked the heart rates of young choir singers and found them rising and falling in step, most strongly during a slow, repeated phrase. The likely link is shared breathing. Only 11 recordings could be used, and the study did not test whether singing improves health.",
+      "details": "Fifteen healthy 18-year-olds with choir experience wore ear clips that recorded their heart rates. They read silently, hummed while breathing whenever they liked, sang a well-known hymn, and sang a slow mantra, taking breaths only between its ten-second phrases.\n\nHeart rate naturally varies with breathing. While humming, each singer settled into an individual rhythm. During the hymn, their patterns became more alike, and during the mantra they lined up most strongly, because everyone was breathing on the same slow cycle. A closer look at five other singers, whose breathing was also recorded, showed the same connection.\n\nThis was a small study: four of the 15 recordings had technical problems and were left out. The hearts were not beating as one. It was the gradual speeding up and slowing down that matched. The authors discuss what this might mean for wellbeing, but they did not measure lasting benefits."
+    },
+    {
+      "id": "denmark-strait-underwater-waterfall",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceURL": "https://oceanservice.noaa.gov/facts/largest-waterfall.html",
+      "sourceDate": null,
+      "topic": "Ocean",
+      "headline": "The world's largest waterfall is hidden under the sea",
+      "summary": "Between Iceland and Greenland, cold water slides beneath warmer water and pours down a huge drop in the seafloor. NOAA estimates the flow at more than 123 million cubic feet per second, yet nothing shows at the surface. The figures come from a short explainer and are estimates.",
+      "details": "A waterfall inside an ocean sounds impossible, but cold water is denser than warm water. In the Denmark Strait, frigid water flowing south from the Nordic Seas meets warmer water from the Irminger Sea. The cold water sinks beneath it and spills over a steep drop in the ocean floor.\n\nAccording to NOAA, the falls begin about 2,000 feet below the surface and plunge to a depth of 10,000 feet near the southern tip of Greenland. The tallest waterfall on land drops 3,212 feet. For all that movement, the turbulence cannot be noticed from above without scientific instruments.\n\nThe page is a brief introduction for general readers and does not explain how the flow was measured. It also describes the height in two ways: the text says nearly two miles, while its infographic says about 11,500 feet. Both are best read as approximate."
+    },
+    {
+      "id": "fermented-foods-microbiome-2021",
+      "sourceName": "Cell (author manuscript)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020749/",
+      "sourceDate": "2021-07-12",
+      "topic": "Food and the body",
+      "headline": "Two diets, ten weeks: fermented foods changed the gut's mix of microbes",
+      "summary": "Healthy adults who ate more fermented foods gained a wider variety of gut microbes, and several markers of inflammation fell. A high-fiber diet did not raise that variety over the same period. Each group had just 18 people, and the study's main immune measure did not change significantly with either diet.",
+      "details": "Researchers assigned healthy adults to eat more fiber or more fermented foods, such as yogurt, kimchi and kombucha. The diet period lasted ten weeks within a 17-week study. The fermented group went from less than one serving a day to about six, while the fiber group roughly doubled its fiber intake.\n\nIn the fermented group, the variety of gut microbes grew and a number of inflammatory markers declined. In the fiber group, overall variety stayed about the same, though the microbes' capacity to break down plant carbohydrates increased. Immune responses there differed from person to person.\n\nThe study's primary outcome, a combined score of immune response, did not change significantly in either group. The encouraging results came from secondary and exploratory measures in 18 healthy people per diet, with no group that kept its usual diet. The study did not show whether anyone became ill less often."
+    },
+    {
+      "id": "social-laughter-pain-threshold-2011",
+      "sourceName": "Proceedings of the Royal Society B",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3267132/",
+      "sourceDate": "2011-09-14",
+      "topic": "Laughter",
+      "imageAsset": "NourishConnection",
+      "headline": "After a good laugh, people could put up with a little more pain",
+      "summary": "Across six experiments with videos and live stage shows, people's pain thresholds were higher after laughing than after a comparison condition. The researchers suspect endorphins, the body's own opioids. They inferred that from the pain tests rather than measuring endorphins directly.",
+      "details": "Laughter is a large part of how people communicate, yet the authors argue it has received less study than it deserves. They ran six experiments on relaxed, social laughter. Some took place in a laboratory, where people watched videos, and others took place at live stage performances.\n\nPain thresholds were significantly higher after laughter than in the control condition. The team reports that the effect came from laughing itself and not simply from being in a better mood. They suggest that laughter may trigger endorphins, and that this could help explain why laughing together seems to bring people closer.\n\nThe pain test was used as a stand-in for endorphin release, so the chemistry was inferred, not observed. The role in social bonding is also a proposal. The experiments looked at a short-lived change after laughing and did not test laughter as a treatment for pain."
+    }
+  ],
+  "nextPage": null
+}

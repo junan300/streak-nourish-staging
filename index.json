@@ -1,112 +1,113 @@
 {
   "schemaVersion": 1,
-  "edition": "December 17–23, 2026",
-  "leadStartsOn": "2026-12-17",
+  "edition": "December 24–30, 2026",
+  "leadStartsOn": "2026-12-24",
   "articles": [
     {
-      "id": "mind-wandering-happiness-2010",
-      "sourceName": "Harvard Gazette (Science study)",
-      "sourceURL": "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/",
-      "sourceDate": "2010-11-12",
-      "topic": "Attention and mood",
+      "id": "reindeer-red-nose-2012",
+      "sourceName": "The BMJ",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369/",
+      "sourceDate": "2012-12-14",
+      "topic": "Reindeer noses",
+      "headline": "Science once went looking for Rudolph's red nose, and found a dense web of blood vessels",
+      "summary": "Researchers filmed the tiny blood vessels inside the noses of five people and two reindeer. The reindeer had a vessel density 25 percent higher. The study ran in the BMJ's playful Christmas research section, and two animals make a very small sample.",
+      "details": "For the BMJ's Christmas 2012 research, a team from the Netherlands and Norway used a hand-held video microscope to look at living blood vessels inside the nose. They filmed five healthy volunteers in Amsterdam and two lightly anaesthetised adult reindeer in Tromsø.\n\nThe reindeer's nasal lining was packed with looping, hairpin-like capillaries full of red blood cells, and its vessel density was 25 percent higher than in the human noses. In a heat-sensing image taken after a treadmill test, a reindeer's nose showed up as a warm red spot. The authors suggest this rich supply helps protect the nose from freezing and helps regulate the temperature of the brain.\n\nThe measurements were real, while the conclusions about Rudolph and his flying duties were a seasonal joke. Only two reindeer were studied, and the microscope could reach only some surfaces inside the nose."
+    },
+    {
+      "id": "alone-with-thoughts-2014",
+      "sourceName": "Science (author manuscript)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4330241/",
+      "sourceDate": "2014-07-04",
+      "topic": "The quiet mind",
       "imageAsset": "NourishStillness",
-      "headline": "Our minds drift almost half the time, and a phone app caught it happening",
-      "summary": "An iPhone app pinged 2,250 volunteers at random moments and found their minds wandering 46.9 percent of the time. People tended to feel less happy while their minds wandered. The data were observational, so which came first is suggested rather than proven.",
-      "details": "Harvard psychologists Matthew Killingsworth and Daniel Gilbert built an iPhone web app that contacted volunteers at random moments. It asked what they were doing, whether they were thinking about it or about something else, and how happy they felt. About 250,000 answers came from 2,250 people aged 18 to 88.\n\nMinds were wandering 46.9 percent of the time on average, and at least 30 percent of the time in every one of 22 everyday activities but one. People were less happy while their minds wandered. Mind-wandering explained about 10.8 percent of momentary happiness, compared with about 4.6 percent for the activity itself.\n\nThe participants were volunteers, and this was an observational study rather than an experiment. Time-lag analyses pointed to wandering coming before the dip in mood, but that suggests a direction rather than proving one."
+      "headline": "Left alone with their thoughts, some people chose a small electric shock instead",
+      "summary": "In 11 studies, people spent 6 to 15 minutes alone with nothing to do but think, and many found it hard to enjoy. In one, 18 of 42 people pressed a button that gave them an electric shock. That study was small, and most of the participants across the series were students.",
+      "details": "Psychologists asked people to put away their phones and belongings and spend a short time in a bare room, entertaining themselves with their thoughts. Across the first six studies, 89 percent rated their mind wandering at or above the midpoint of the scale, even with nothing competing for their attention.\n\nIn a later study, people could press a button for a shock during 15 minutes alone. Twelve of 18 men and six of 24 women did so at least once, though all of them had earlier said they would pay to avoid it. Planning pleasant thoughts in advance did not reliably make the time more enjoyable.\n\nReactions varied, and roughly half of the people in the first six studies rated their enjoyment above the midpoint. Most participants were college students, although adults up to age 77 gave similar answers in one study. The research did not test meditation."
     },
     {
-      "id": "earth-closest-to-sun-in-winter",
-      "sourceName": "NASA Space Place",
-      "sourceURL": "https://spaceplace.nasa.gov/seasons/en/",
-      "sourceDate": null,
-      "topic": "Earth and the seasons",
-      "headline": "Northern winter arrives just as Earth swings closest to the Sun",
-      "summary": "December is cold in the Northern Hemisphere even though Earth is nearest the Sun in January. NASA explains that the tilt of Earth's axis, not its distance from the Sun, makes the seasons. This is a short general explainer, so it gives months rather than exact dates.",
-      "details": "Earth's axis is tilted, and as the planet travels around the Sun that tilt keeps pointing the same way in space. Around June the North Pole leans toward the Sun; around December the South Pole does. That lean is what brings northern winter in December.\n\nEarth's orbit is not a perfect circle, so its distance from the Sun does change. According to NASA Space Place, the closest point, called perihelion, comes in January and the farthest, aphelion, in July. Compared with how far away the Sun is, that change makes little difference to our weather.\n\nThe page is a brief explainer for general readers. It names months rather than exact dates or distances, and it does not go into how the changing distance affects other parts of the climate system."
+      "id": "parker-solar-probe-closest-pass-2024",
+      "sourceName": "NASA Science",
+      "sourceURL": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/",
+      "sourceDate": "2024-12-27",
+      "topic": "Space",
+      "headline": "On Christmas Eve 2024, a spacecraft flew through the Sun's outer atmosphere",
+      "summary": "NASA's Parker Solar Probe passed 3.8 million miles above the Sun's surface at 430,000 miles per hour, a record for both closeness and speed at the time. A simple signal two days later showed it had survived. NASA's announcement covers the flight itself rather than scientific results from the pass.",
+      "details": "On December 24, 2024, Parker Solar Probe swept through the corona, the Sun's thin outer atmosphere. NASA said it was moving faster than any human-made object ever had. Late on December 26, a beacon tone reached Earth and confirmed that the spacecraft was operating normally.\n\nThe corona can exceed 1 million degrees Fahrenheit, but it is so thin that the probe's carbon foam shield was expected to warm to about 1,800 degrees. Behind the shield, the instruments stay near a comfortable room temperature. To picture the distance, NASA shrinks the gap between the Sun and Earth to a football field: the probe would be four yards from the end zone.\n\nThe announcement came three days after the pass. It confirmed that the spacecraft had made it through, but it did not report findings from the measurements made along the way."
     },
     {
-      "id": "daily-steps-mortality-2022",
-      "sourceName": "The Lancet Public Health",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
-      "sourceDate": null,
-      "topic": "Walking and health",
-      "headline": "Fifteen studies of step counts found a link with longer life that leveled off by age",
-      "summary": "Pooling 15 cohorts with nearly 47,500 adults, researchers found more daily steps were linked with a lower risk of death, until about 6,000–8,000 steps for people 60 and older and 8,000–10,000 for younger adults. The studies were observational, so they cannot show that steps caused the difference.",
-      "details": "An international group pooled 15 studies in which adults wore devices that counted their steps. Together they included 47,471 people, 3,013 of whom died over a median follow-up of about seven years. The work was funded by the US Centers for Disease Control and Prevention.\n\nCompared with the quarter of people who took the fewest steps, a median of about 3,500 a day, the other groups had progressively lower risk of death from any cause. The decline levelled off at around 6,000 to 8,000 steps a day for adults 60 and older and 8,000 to 10,000 for younger adults. Faster stepping showed weaker or mixed links once total steps were counted.\n\nThe authors stress that causal conclusions cannot be drawn. Steps were measured only once, other differences between people may remain, and all studies came from high-income countries with mostly White volunteers."
-    },
-    {
-      "id": "arctic-tern-longest-migration-2010",
-      "sourceName": "PNAS",
-      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/20080662/",
-      "sourceDate": "2010-01-11",
-      "topic": "Animal migration",
-      "headline": "Tiny trackers followed Arctic terns on the longest migration known for any animal",
-      "summary": "Researchers fitted 11 Arctic terns with 1.4-gram trackers and found some flew more than 80,000 km in a year, between Arctic breeding grounds and the Southern Ocean. The birds rode global wind systems and paused at a newly found stopover in the North Atlantic. The tracks come from a small number of birds from two colonies.",
-      "details": "Arctic terns weigh under 125 grams, yet earlier sightings suggested they might make the longest seasonal journey of any animal. To check, scientists attached miniature 1.4-gram geolocators to 11 terns at breeding colonies in Greenland and Iceland.\n\nSome birds travelled more than 80,000 km in a year. The tracks confirmed their main wintering region and revealed a previously unknown stopover in the open North Atlantic. Heading south, birds from the same colony followed either the African or the South American coast, but they all returned on a similar S-shaped path, crossing the Atlantic from east to west near the equator. They favoured rich feeding waters and used prevailing winds to save energy.\n\nThe study tracked only a handful of birds from two breeding populations, so other colonies may travel differently."
-    },
-    {
-      "id": "loving-kindness-positive-emotions-2008",
-      "sourceName": "Journal of Personality and Social Psychology",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156028/",
-      "sourceDate": null,
-      "topic": "Loving-kindness meditation",
-      "imageAsset": "NourishConnection",
-      "headline": "Seven weeks of loving-kindness meditation lifted office workers' everyday good feelings",
-      "summary": "In a workplace experiment, employees who took six loving-kindness meditation classes reported more positive emotions day to day than a waitlist group, and those gains were linked to more social support and life satisfaction. The comparison group received no alternative activity, and all measures were self-reported.",
-      "details": "Psychologist Barbara Fredrickson and colleagues invited employees of a software company in Detroit to take part. People were randomly assigned either to a loving-kindness meditation workshop, six 60-minute group sessions over seven weeks, or to a waitlist that received the same workshop afterwards. The final analysis included 139 people, and both groups filled in daily emotion reports for nine weeks.\n\nMeditators reported growing positive emotions over time. Those gains went along with increases in mindfulness, purpose in life and social support and fewer illness symptoms, which in turn predicted higher life satisfaction and fewer depressive symptoms.\n\nThe waitlist group did no comparable activity, so expectations may have differed between groups, as the authors acknowledge. Everything was self-reported, and 63 people who enrolled were left out, mostly for incomplete data."
-    },
-    {
-      "id": "human-body-faint-glow-2009",
-      "sourceName": "PLOS ONE",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/",
-      "sourceDate": "2009-07-16",
-      "topic": "The body's faint light",
-      "headline": "A supersensitive camera caught the human body giving off a faint daily glow",
-      "summary": "Using a cooled, ultra-sensitive camera, Japanese researchers imaged light from the human body about 1,000 times too weak for our eyes to see. The glow was dimmest in the morning and brightest around 4 pm, and strongest on the face. Only five young men were studied.",
-      "details": "The human body gives off a tiny amount of light, thought to be energy released as cells go about their metabolism. Researchers in Japan photographed it with a highly sensitive camera chilled to very low temperatures. Five healthy men in their 20s sat in complete darkness and were imaged for 20 minutes every three hours from 10 am to 10 pm, over three days.\n\nThe glow was weak in the morning, rose through the afternoon and peaked around 4 pm, when the cheeks gave off about twice as much light as at 10 am. The face was always brighter than the body, especially around the mouth and cheeks.\n\nWith just five volunteers, the results describe a pattern rather than a rule. The link to metabolism and the role of skin pigment are possible explanations the authors suggest, not findings they tested."
-    },
-    {
-      "id": "sleep-brain-clearance-mice-2013",
-      "sourceName": "Science",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3880190/",
-      "sourceDate": "2013-10-18",
-      "topic": "Sleep and the brain",
+      "id": "sleep-and-the-common-cold-2015",
+      "sourceName": "SLEEP (University research)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4531403/",
+      "sourceDate": "2015-09-01",
+      "topic": "Sleep and health",
       "imageAsset": "NourishRest",
-      "headline": "In sleeping mice, the brain opened up space to rinse away waste",
-      "summary": "Imaging live mice, researchers saw the gaps between brain cells widen by about 60% during sleep, letting fluid flow through and clear the waste protein beta-amyloid faster. The work was done in mice, and whether the same happens in people was not tested.",
-      "details": "Scientists at the University of Rochester watched the brains of live mice with a special microscope and tracked how a small molecule spread through brain tissue. They compared mice that were naturally asleep, anaesthetised or awake.\n\nDuring sleep or anaesthesia, the space between brain cells grew by about 60%. That let much more of the fluid that bathes the brain flow into the tissue: a fluorescent tracer's inflow dropped by about 95% when the same mice were awake. Beta-amyloid, a protein waste product, was also cleared faster during sleep. The authors propose that part of what makes sleep restorative may be this clean-out.\n\nAll the experiments were in mice. The study does not show the same process or its size in people, and the restorative role of the clean-out remains a proposal."
+      "headline": "Volunteers let scientists give them a cold virus, after a week of sleep tracking",
+      "summary": "Researchers tracked the sleep of 164 healthy adults for a week, then gave them nasal drops containing a cold virus. Those who had slept less than six hours a night had higher odds of a cold than those who slept more than seven. Sleep was observed rather than assigned, so this is a link, not proof of cause.",
+      "details": "Many sleep studies rely on memory. Here, 164 healthy adults aged 18 to 55 wore wrist sensors for seven days. They then went into quarantine, received nasal drops containing a rhinovirus, and were watched for five days. A cold counted only if there was an infection along with objective signs of illness.\n\nCompared with people who slept more than seven hours, the odds of a cold were about four times higher for those who slept five to six hours or less than five. People who slept between six and seven hours were at no clearly greater risk. How broken up the sleep was showed no link with catching a cold. The link held after accounting for existing antibodies, age and other health habits.\n\nThe researchers did not decide how long anyone slept, so something else could be involved. The estimates also have very wide margins, which means the true size of the effect is uncertain."
     },
     {
-      "id": "awe-walks-older-adults-2020",
-      "sourceName": "Emotion",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034841/",
-      "sourceDate": "2020-09-21",
-      "topic": "Awe and wellbeing",
+      "id": "cyclic-sighing-mood-2023",
+      "sourceName": "Cell Reports Medicine",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
+      "sourceDate": "2023-01-10",
+      "topic": "Breathing",
       "imageAsset": "NourishStillness",
-      "headline": "Older adults who went looking for awe on short walks smiled more as the weeks passed",
-      "summary": "Older adults who took weekly 15-minute walks while looking for awe reported more joy and kindness-related feelings and less daily distress than those who simply walked. Neither group changed on standard anxiety, depression or life-satisfaction measures, and the study was small.",
-      "details": "Researchers at UC San Francisco and UC Berkeley asked 60 healthy older adults to take a 15-minute outdoor walk each week for eight weeks. Half, chosen at random, were encouraged to notice things that filled them with awe; the others walked as usual. Everyone took a photo of themselves on each walk and rated their feelings, and 52 were included in the analysis.\n\nAwe walkers felt more awe, and their selfies increasingly showed a 'small self' against the scene. They reported more joy and prosocial feelings such as compassion, and their smiles grew more intense. In daily life they reported more prosocial positive emotions and less distress.\n\nAnxiety, depression and life satisfaction did not change in either group. The volunteers were healthy and few, and most results relied on their own reports."
+      "headline": "Five minutes a day of long, slow sighs nudged mood upward in a month-long study",
+      "summary": "In a 28-day study of 108 people, breathing exercises raised positive mood more than mindfulness meditation did, and a pattern of long exhales called cyclic sighing did best. Anxiety in the moment eased about equally in both. The groups were small and practiced at home without supervision.",
+      "details": "Participants, mostly recruited from a Stanford psychology class, were randomly assigned to mindfulness meditation or one of three breathing exercises. Each took five minutes a day. In cyclic sighing, a slow inhale is topped up with a second, shorter one, then followed by a long, full exhale.\n\nAnxiety in the moment and negative feelings eased after practice in both the meditation and breathing groups, with no clear difference between them. Positive feelings rose more with breathwork, and cyclic sighing was the only single exercise clearly ahead of meditation. That group's breathing rate also slowed more.\n\nThe authors list several limits. They could not closely check how people practiced, each group was small, and nobody was followed after the four weeks. General, longer-lasting anxiety did not change significantly in any group, and there was no group that did nothing for comparison."
     },
     {
-      "id": "alaska-wood-frog-freeze-2013",
-      "sourceName": "Journal of Experimental Biology",
-      "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/23966588/",
-      "sourceDate": "2013-09-15",
-      "topic": "Frogs that freeze",
-      "headline": "Alaska's wood frogs survived freezing at -16°C in lab tests",
-      "summary": "Wood frogs from Interior Alaska stockpile sugar and urea for winter and, in the lab, survived being frozen at -16°C and staying frozen for two months at -4°C. Those limits came from laboratory freezing, and how the compounds protect them is still partly a hypothesis.",
-      "details": "Biologists at Miami University in Ohio compared wood frogs from Interior Alaska, near the northern edge of the species' range, with wood frogs from southern Ohio. In winter, the Alaskan frogs more than tripled the glycogen stored in their livers and built up urea and an unidentified substance in their blood.\n\nIn laboratory tests, Alaskan frogs survived freezing down to -16°C, some 10 to 13 degrees colder than the southern frogs tolerate, and lived through two months frozen at -4°C. When frozen, they made glucose and urea, packed them into tissues including the brain, and showed less damage after thawing than Ohio frogs.\n\nThe authors suggest these compounds limit ice formation inside the body, but that explanation is presumed rather than proven. One of the substances remains unidentified, and the survival limits come from the lab rather than the wild."
+      "id": "shrew-skulls-shrink-in-winter-2017",
+      "sourceName": "Max Planck Society (Current Biology study)",
+      "sourceURL": "https://www.mpg.de/11667328/shrews-shrink-in-winter-and-regrow-in-spring",
+      "sourceDate": "2017-10-23",
+      "topic": "Animals in winter",
+      "headline": "A shrew's skull shrinks for winter, then partly grows back in spring",
+      "summary": "X-rays of the same wild shrews across the seasons showed their braincases shrinking by an average of 15.3 percent before winter and regrowing by 9.3 percent in spring. The researchers think a smaller body helps the animals get by on scarce food, but the X-rays do not prove the reason.",
+      "details": "A Polish zoologist, August Dehnel, noticed decades ago that shrews caught in winter were smaller. It was unclear whether each animal really shrank or whether the bigger ones simply failed to survive. To find out, researchers in Germany caught common shrews near Lake Constance, fitted them with tiny ID chips and X-rayed their skulls. They released the animals and X-rayed about a third of them again after recapture.\n\nThe individuals themselves were changing. Braincases shrank by an average of 15.3 percent ahead of winter, then regrew by 9.3 percent in spring. Body mass fell by 17.6 percent and later rose by 83.4 percent.\n\nShrews weigh about ten grams and can starve after two to three hours without food. The team suggests that shrinking saves energy in the lean months. That is their interpretation, since the X-rays recorded the change and not its purpose."
     },
     {
-      "id": "nature-120-minutes-week-2019",
-      "sourceName": "Scientific Reports",
-      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
-      "sourceDate": "2019-06-13",
-      "topic": "Time in nature",
-      "headline": "Two hours a week outdoors in nature went with better reported health in a big English survey",
-      "summary": "Among nearly 20,000 adults in England, those who spent at least 120 minutes in nature the previous week were more likely to report good health and high wellbeing, with no further gain beyond about 200–300 minutes. The survey was a single snapshot, so it cannot show that nature caused the difference.",
-      "details": "Researchers at the University of Exeter analysed a national survey of 19,806 adults in England. People said how much time they had spent in natural places for recreation over the past seven days and rated their health and wellbeing. The analysis accounted for nearby greenspace and other personal and neighbourhood factors.\n\nCompared with people who had no nature contact that week, those reporting 120 minutes or more were more likely to describe good health and high wellbeing. The link peaked at around 200 to 300 minutes. It held for older adults and people with long-term health conditions, and it did not matter whether the time came in one visit or several.\n\nThis was a one-time, self-reported survey, and time in nature explained only a small part of the differences. The authors call for longer-term and experimental studies before drawing firm conclusions."
+      "id": "choir-hearts-in-step-2013",
+      "sourceName": "Frontiers in Psychology",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705176/",
+      "sourceDate": "2013-07-09",
+      "topic": "Music and the heart",
+      "imageAsset": "NourishConnection",
+      "headline": "When a choir breathes together, the singers' hearts speed up and slow down together",
+      "summary": "Swedish researchers tracked the heart rates of young choir singers and found them rising and falling in step, most strongly during a slow, repeated phrase. The likely link is shared breathing. Only 11 recordings could be used, and the study did not test whether singing improves health.",
+      "details": "Fifteen healthy 18-year-olds with choir experience wore ear clips that recorded their heart rates. They read silently, hummed while breathing whenever they liked, sang a well-known hymn, and sang a slow mantra, taking breaths only between its ten-second phrases.\n\nHeart rate naturally varies with breathing. While humming, each singer settled into an individual rhythm. During the hymn, their patterns became more alike, and during the mantra they lined up most strongly, because everyone was breathing on the same slow cycle. A closer look at five other singers, whose breathing was also recorded, showed the same connection.\n\nThis was a small study: four of the 15 recordings had technical problems and were left out. The hearts were not beating as one. It was the gradual speeding up and slowing down that matched. The authors discuss what this might mean for wellbeing, but they did not measure lasting benefits."
+    },
+    {
+      "id": "denmark-strait-underwater-waterfall",
+      "sourceName": "NOAA National Ocean Service",
+      "sourceURL": "https://oceanservice.noaa.gov/facts/largest-waterfall.html",
+      "sourceDate": null,
+      "topic": "Ocean",
+      "headline": "The world's largest waterfall is hidden under the sea",
+      "summary": "Between Iceland and Greenland, cold water slides beneath warmer water and pours down a huge drop in the seafloor. NOAA estimates the flow at more than 123 million cubic feet per second, yet nothing shows at the surface. The figures come from a short explainer and are estimates.",
+      "details": "A waterfall inside an ocean sounds impossible, but cold water is denser than warm water. In the Denmark Strait, frigid water flowing south from the Nordic Seas meets warmer water from the Irminger Sea. The cold water sinks beneath it and spills over a steep drop in the ocean floor.\n\nAccording to NOAA, the falls begin about 2,000 feet below the surface and plunge to a depth of 10,000 feet near the southern tip of Greenland. The tallest waterfall on land drops 3,212 feet. For all that movement, the turbulence cannot be noticed from above without scientific instruments.\n\nThe page is a brief introduction for general readers and does not explain how the flow was measured. It also describes the height in two ways: the text says nearly two miles, while its infographic says about 11,500 feet. Both are best read as approximate."
+    },
+    {
+      "id": "fermented-foods-microbiome-2021",
+      "sourceName": "Cell (author manuscript)",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020749/",
+      "sourceDate": "2021-07-12",
+      "topic": "Food and the body",
+      "headline": "Two diets, ten weeks: fermented foods changed the gut's mix of microbes",
+      "summary": "Healthy adults who ate more fermented foods gained a wider variety of gut microbes, and several markers of inflammation fell. A high-fiber diet did not raise that variety over the same period. Each group had just 18 people, and the study's main immune measure did not change significantly with either diet.",
+      "details": "Researchers assigned healthy adults to eat more fiber or more fermented foods, such as yogurt, kimchi and kombucha. The diet period lasted ten weeks within a 17-week study. The fermented group went from less than one serving a day to about six, while the fiber group roughly doubled its fiber intake.\n\nIn the fermented group, the variety of gut microbes grew and a number of inflammatory markers declined. In the fiber group, overall variety stayed about the same, though the microbes' capacity to break down plant carbohydrates increased. Immune responses there differed from person to person.\n\nThe study's primary outcome, a combined score of immune response, did not change significantly in either group. The encouraging results came from secondary and exploratory measures in 18 healthy people per diet, with no group that kept its usual diet. The study did not show whether anyone became ill less often."
+    },
+    {
+      "id": "social-laughter-pain-threshold-2011",
+      "sourceName": "Proceedings of the Royal Society B",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3267132/",
+      "sourceDate": "2011-09-14",
+      "topic": "Laughter",
+      "imageAsset": "NourishConnection",
+      "headline": "After a good laugh, people could put up with a little more pain",
+      "summary": "Across six experiments with videos and live stage shows, people's pain thresholds were higher after laughing than after a comparison condition. The researchers suspect endorphins, the body's own opioids. They inferred that from the pain tests rather than measuring endorphins directly.",
+      "details": "Laughter is a large part of how people communicate, yet the authors argue it has received less study than it deserves. They ran six experiments on relaxed, social laughter. Some took place in a laboratory, where people watched videos, and others took place at live stage performances.\n\nPain thresholds were significantly higher after laughter than in the control condition. The team reports that the effect came from laughing itself and not simply from being in a better mood. They suggest that laughter may trigger endorphins, and that this could help explain why laughing together seems to bring people closer.\n\nThe pain test was used as a stand-in for endorphin release, so the chemistry was inferred, not observed. The role in social bonding is also a proposal. The experiments looked at a short-lived change after laughing and did not test laughter as a treatment for pain."
     }
   ],
-  "nextPage": "editions/0f1ab210862e2b30163d/2.json"
+  "nextPage": "editions/8be229dfb55be3aee04e/2.json"
 }
